@@ -27,9 +27,9 @@ For now, we have developed a workable prototype of RustCompCert, which we test e
 I summarize the long-term roadmap of RustCompCert here, marking what has been finished and what has not:
 
 - [x] A verified compiler for an ownership subset of Rust (i.e., Rust without reference), which serves as the framework of RustCompCert.
-- [ ] Formalization and verification of the borrow checking algorithm:
+- [x] Formalization and verification of the borrow checking algorithm:
   + [x] Implement the borrow checker based on Polonius
-  + [ ] Verify the borrow checker. This is the most difficult part because we aim to fully verify a borrow checking algorithm. But I already have an idea of how to prove it and am currently working on it.
+  + [x] Verify the borrow checker. This is the most difficult part because we aim to fully verify a borrow checking algorithm. Paper comming soon!
 - [ ] Support realistic Rust code. For example, using tools like [Charon](https://github.com/AeneasVerif/charon) to translate real Rust code to our language subset.
 - [ ] Connect our verified compiler to some Rust verification tools to achieve end-to-end program verification.
 
