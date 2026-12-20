@@ -29,13 +29,16 @@ I summarize the long-term roadmap of RustCompCert here, marking what has been fi
 - [x] A verified compiler for an ownership subset of Rust (i.e., Rust without reference), which serves as the framework of RustCompCert.
 - [x] Formalization and verification of the borrow checking algorithm:
   + [x] Implement the borrow checker based on Polonius
-  + [x] Verify the borrow checker. This is the most difficult part because we aim to fully verify a borrow checking algorithm. Paper comming soon!
+  + [x] Verify the borrow checker. This is the most difficult part because we aim to fully verify a borrow checking algorithm.
 - [ ] Support realistic Rust code. For example, using tools like [Charon](https://github.com/AeneasVerif/charon) to translate real Rust code to our language subset.
 - [ ] Connect our verified compiler to some Rust verification tools to achieve end-to-end program verification.
 
 # **Publications**
 
 ## Published
+
+- **Jinhua Wu**, Yuting Wang*, and Zhemin Chen. Verified Implementation of the Next-gen Borrow Checking Algorithm for Rust via Abstract Interpretation. Accepted at OOPSLA 2027.
+  [[arXiv](https://arxiv.org/abs/2611.06319) | [PDF](https://arxiv.org/pdf/2611.06319)]
 
 - Ling Zhang, Yuting Wang*, **Jinhua Wu**, Jérémie Koenig, and Zhong Shao. Fully Composable and Adequate Verified Compilation with Direct Refinements between Open Modules. Proceedings of the ACM on Programming Languages, 8(POPL), 2024.
   [[DOI](https://doi.org/10.1145/3632914) | [PDF](https://jhc.sjtu.edu.cn/~yutingwang/files/papers/popl24.pdf) | [Slides](https://jhc.sjtu.edu.cn/~yutingwang/files/slides/2024-popl.pdf) | [Code](https://github.com/SJTU-PLV/direct-refinement-popl24-artifact)]
