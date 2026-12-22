@@ -37,8 +37,8 @@ I summarize the long-term roadmap of RustCompCert here, marking what has been fi
 
 ## Published
 
-- **Jinhua Wu**, Yuting Wang*, and Zhemin Chen. Verified Implementation of the Next-gen Borrow Checking Algorithm for Rust via Abstract Interpretation. Accepted at OOPSLA 2027.
-  [[arXiv](https://arxiv.org/abs/2611.06319) | [PDF](https://arxiv.org/pdf/2611.06319)]
+- **Jinhua Wu**, Yuting Wang*, and Zhemin Chen. Verified Implementation of the Next-gen Borrow Checking Algorithm for Rust via Abstract Interpretation. Accepted to OOPSLA 2027.
+  [[PDF](https://arxiv.org/pdf/2611.06319)]
 
 - Ling Zhang, Yuting Wang*, **Jinhua Wu**, Jérémie Koenig, and Zhong Shao. Fully Composable and Adequate Verified Compilation with Direct Refinements between Open Modules. Proceedings of the ACM on Programming Languages, 8(POPL), 2024.
   [[DOI](https://doi.org/10.1145/3632914) | [PDF](https://jhc.sjtu.edu.cn/~yutingwang/files/papers/popl24.pdf) | [Slides](https://jhc.sjtu.edu.cn/~yutingwang/files/slides/2024-popl.pdf) | [Code](https://github.com/SJTU-PLV/direct-refinement-popl24-artifact)]
