@@ -53,7 +53,8 @@ I summarize the long-term roadmap of RustCompCert here, marking what has been fi
 
 - **Jinhua Wu**, Yuting Wang, Liukun Yu, Linglong Meng. End-to-end Compositional Verification of Program Safety through Verified and Verifying Compilation. [URL](https://arxiv.org/abs/2510.10015)
 
-- **Jinhua Wu**, Yuting Wang, Liukun Yu, Linglong Meng. RustCompCert: A Verified and Verifying Compiler for a Sequential Subset of Rust. [URL](https://arxiv.org/abs/2602.07455)
+- **Jinhua Wu**, Yuting Wang, Liukun Yu, Linglong Meng. RustCompCert: A Verified and Verifying Compiler for a Sequential Subset of Rust. [URL](https://arxiv.org/abs/2602.07455)<br>
+  *The full version is under submission.*
 
 ## Talks
 
